@@ -1,0 +1,17 @@
+{
+  "app": {
+    "port": 3000
+  },
+  "db": {
+    "host": "localhost",
+    "port": 5432,
+    "username": "postgres",
+    "password": "password",
+    "database": "rate_limiter",
+    "dialect": "postgres"
+  },
+  "redis": {
+    "host": "localhost",
+    "port": 6379
+  }
+}
